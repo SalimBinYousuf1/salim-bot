@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: salim-bot
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install --build-from-source
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20.11.1"
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: UPSTASH_REDIS_REST_URL
+        value: https://novel-frog-45512.upstash.io
+      - key: UPSTASH_REDIS_REST_TOKEN
+        value: AbHIAAIncDFhMmI0M2QwMDg0ZGE0NzA4YWI2MjA1YzE0NTZkY2MyYnAxNDU1MTI
+      - key: NVIDIA_API_KEY
+        value: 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
+      - key: NVIDIA_BASE_URL
+        value: https://integrate.api.nvidia.com/v1
+      - key: PRIMARY_MODEL
+        value: moonshotai/kimi-k2-instruct
+      - key: FALLBACK_MODEL
+        value: meta/llama-3.3-70b-instruct
+      - key: VISION_MODEL
+        value: microsoft/phi-3.5-vision-instruct
