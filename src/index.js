@@ -1,4 +1,4 @@
-require('dotenv').config();
+try { require('dotenv').config(); } catch {} // optional, Render injects env vars directly
 const express = require('express');
 const http = require('http');
 const { WebSocketServer } = require('ws');
